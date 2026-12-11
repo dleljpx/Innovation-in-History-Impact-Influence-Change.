@@ -13,7 +13,9 @@ pip install -r requirements.txt
 Set the start command to:
 
 ```sh
-gunicorn app:app
+python main.py
 ```
 
-The included `Procfile` also declares this start command for hosts that use it.
+The entrypoint listens on `0.0.0.0` and uses the port provided in the `PORT`
+environment variable (defaulting to `8000`). The included `Procfile` declares
+the same start command for hosts that use it.
